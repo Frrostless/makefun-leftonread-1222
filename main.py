@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 # The excuse itself: one sentence, plain UTF-8, no padding.
-LINE = "I read it at a red light, composed the perfect answer out loud to my steering wheel, and the light turned green on my whole personality."
+LINE = "Your text landed while my hands were covered in raw chicken, so I tapped it with my elbow, read it, and seasoned the silence for two days."
 
 # Gate limits here are generous: one line, 1..240 characters.
 MIN_CHARS = 1
