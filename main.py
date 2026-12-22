@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Left on Read, One Sentence: Your Funniest Excuse - version 2 (raw-chicken-elbow).
+"""Left on Read, One Sentence: Your Funniest Excuse - version 3 (workshopping-with-sister).
 
 Writes exactly one line to entry.txt in the output directory
 ($MAKEFUN_OUTPUT_DIR, default /output) and prints it. The gate
@@ -9,7 +9,7 @@ allows 1 to 240 characters of UTF-8 text on a single line.
 import os
 import sys
 
-LINE = 'Your text landed while my hands were covered in raw chicken, so I tapped it with my elbow, read it, and seasoned the silence for two days.'
+LINE = "I saw it, panicked because it deserved better than 'haha yeah,' and have been workshopping a reply with my sister since Tuesday."
 
 MAX_CHARS = 240
 
